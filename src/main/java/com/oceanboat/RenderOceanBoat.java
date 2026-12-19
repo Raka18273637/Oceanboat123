@@ -12,6 +12,14 @@ public class RenderOceanBoat extends RenderBoat {
     }
 
     @Override
+    public void renderMultipass(EntityBoat e, double x, double y, double z, float yaw, float pt) {
+        if (WaveMath.active() && e.isInWater()) {
+            return;
+        }
+        super.renderMultipass(e, x, y, z, yaw, pt);
+    }
+
+    @Override
     public void doRender(EntityBoat e, double x, double y, double z, float yaw, float pt) {
         if (!WaveMath.active() || !e.isInWater()) {
             super.doRender(e, x, y, z, yaw, pt);
