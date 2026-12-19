@@ -1,0 +1,8 @@
+[{
+  "modid": "oceanboat",
+  "name": "Ocean Boat",
+  "description": "Kapal terombang-ambing mengikuti ombak shader OceanWaves (client-side).",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "authorList": ["OceanBoat"]
+}]
